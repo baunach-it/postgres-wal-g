@@ -49,3 +49,11 @@ my-database:
 ```
 ### Base backups (docker compose)
 `docker exec -it my-database wal-g backup-push /var/lib/postgresql/data`
+
+## License
+The Dockerfile in this repository is licensed under [MIT-0](LICENSE).
+
+The image contains third-party software that is subject to its own licenses, including:
+- PostgreSQL from the official `postgres` base image: PostgreSQL License
+- Debian packages of the base image and those installed by the Dockerfile (`wget`, `ca-certificates`): their respective licenses
+- WAL-G, downloaded from its GitHub releases during the build: Apache-2.0
