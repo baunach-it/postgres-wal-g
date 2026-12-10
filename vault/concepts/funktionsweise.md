@@ -12,7 +12,9 @@ Erweitert das offizielle PostgreSQL-Docker-Image (17+) um die WAL-G-Binary
 
 ## Setup im Image
 
-- WAL-G-Binary wird im Build-Prozess heruntergeladen und in `$PATH` installiert.
+- WAL-G-Binary wird im Build-Prozess heruntergeladen, gegen die SHA256 aus `wal-g.sha256` geprueft
+  und in `$PATH` installiert. Fehlt fuer eine WAL-G-Version die Zeile in `wal-g.sha256`, scheitert
+  der Build; eine neue Version braucht also immer zuerst ihre Pruefsumme dort.
 - Standard-PostgreSQL-Entrypoint bleibt erhalten.
 - Archiving wird ueber PostgreSQL-Konfigurations-Parameter aktiviert (zur Laufzeit per
   Container-Start uebergeben — siehe `concepts/empfohlene-postgres-parameter.md`):

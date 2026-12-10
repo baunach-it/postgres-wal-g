@@ -2,6 +2,8 @@
 
 [Dockerfile](https://github.com/baunach-it/postgres-wal-g/blob/main/Dockerfile)
 
+The WAL-G download is verified against a pinned SHA256 from `wal-g.sha256` during the build. To build a new WAL-G version, add its checksum to `wal-g.sha256`; otherwise the build fails.
+
 ## Usage
 ### WAL archiving (docker compose)
 ```
