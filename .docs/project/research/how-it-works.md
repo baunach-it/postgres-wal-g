@@ -1,7 +1,7 @@
 ---
-type: concept
-repo: postgres-wal-g
-status: active
+type: research
+title: Funktionsweise von postgres-wal-g
+updated: 2026-12-10
 tags: [postgres, wal-g, archiving, s3, db-image]
 ---
 
@@ -17,7 +17,7 @@ Erweitert das offizielle PostgreSQL-Docker-Image (17+) um die WAL-G-Binary
   der Build; eine neue Version braucht also immer zuerst ihre Pruefsumme dort.
 - Standard-PostgreSQL-Entrypoint bleibt erhalten.
 - Archiving wird ueber PostgreSQL-Konfigurations-Parameter aktiviert (zur Laufzeit per
-  Container-Start uebergeben — siehe `concepts/empfohlene-postgres-parameter.md`):
+  Container-Start uebergeben — siehe `recommended-postgres-parameters.md`):
   - `archive_mode=on`
   - `archive_command='wal-g wal-push %p'`
   - `wal_level=replica`
@@ -50,7 +50,8 @@ docker exec -it my-database wal-g backup-list
 
 ## Bezug
 
-- Workspace-Vault: `concepts/wal-g-archiving.md`, `concepts/pg-dump-vs-wal-g.md`,
-  `decisions/2026-05-04-multi-arch-ausser-wal-g.md`
-- Empfohlene Parameter: `concepts/empfohlene-postgres-parameter.md`
-- Doku-Output: `docs/src/content/docs/projekte/docker-images/Postgres-WAL-G/uebersicht.md`
+- Workspace: `../../../../../.docs/project/research/docker/postgres/wal-g-archiving.md`,
+  `../../../../../.docs/project/research/docker/postgres/pg-dump-vs-wal-g.md`,
+  `../../../../../.docs/project/decisions/docker/postgres/2026-05-04-amd64-only-all-images.md`
+- Empfohlene Parameter: `recommended-postgres-parameters.md`
+- Doku-Output: `../../../../../docs/src/content/docs/projekte/docker-images/Postgres-WAL-G/uebersicht.md`

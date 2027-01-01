@@ -1,7 +1,7 @@
 ---
-type: concept
-repo: postgres-wal-g
-status: active
+type: research
+title: Empfohlene PostgreSQL-Parameter
+updated: 2026-05-04
 tags: [postgres, configuration, performance, wal]
 ---
 
@@ -40,5 +40,5 @@ und setzen sinnvolle Defaults fuer Parallelismus und WAL-Groesse.
 
 ## Bezug
 
-- `concepts/funktionsweise.md`
-- Workspace-Vault: `concepts/wal-g-archiving.md`
+- `how-it-works.md`
+- Workspace: `../../../../../.docs/project/research/docker/postgres/wal-g-archiving.md`
